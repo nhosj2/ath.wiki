@@ -33,3 +33,20 @@ Need to mark potentially useful terms!
 
 * vifs/nvifs means virtual interfaces, non-virtual interfaces
 * `static int ath9k_conf_tx` is "configure transmission queue" function
+
+
+## Points of Interest
+
+##### /ath9k/main.c
+* `struct ieee80211_ops ath9k_ops = { ... };`
+  - line 2631
+  - This is an interface to which other code can invoke callbacks. (recall WRR scheduler!)
+* `static int ath9k_conf_tx( ... )`
+  - line 1621
+  - **possibly** used for configuring (or updating) transmission queue
+
+##### /ath9k/mac.c
+managing transmit & receive actions
+
+##### /ath9k/hw.c
+writes parameters such as sifs to hardware (register)
