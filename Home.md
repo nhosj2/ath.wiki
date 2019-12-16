@@ -27,6 +27,7 @@ Need to mark potentially useful terms!
 * ACS := Adaptive Channel Selection
   - AC := Access Control ?
 * **(*)RIFS := Reduced IFS**
+* DMA := Direct Memory Access
 
 ##### Brain-fficial Stuff
 
