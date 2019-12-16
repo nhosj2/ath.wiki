@@ -6,6 +6,8 @@
 
 Need to mark potentially useful terms!
 
+[IEEE 802.11 Standards Dictionary](https://ieeexplore.ieee.org/browse/standards/dictionary?activeStatus=true)
+
 * WOW := Wake On WLAN
 * **(*)chanctx := channel context**
   - `struct ath_chanctx` defined in `/ath9k/ath9k.h`
