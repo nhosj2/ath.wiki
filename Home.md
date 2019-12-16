@@ -24,3 +24,5 @@ Need to mark potentially useful terms!
 * **(*)S-MPDU := Single MAC Protocol Data Unit**
 * CCA := Clear Channel Assessment or Carrier-Controlled Approach
 * TX/RX := Abbreviations for Transmit/Receive
+* ACS := Adaptive Channel Selection
+  - AC := Access Control ?
