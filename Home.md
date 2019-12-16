@@ -26,3 +26,8 @@ Need to mark potentially useful terms!
 * TX/RX := Abbreviations for Transmit/Receive
 * ACS := Adaptive Channel Selection
   - AC := Access Control ?
+
+##### Brain-fficial Stuff
+
+* vifs/nvifs means virtual interfaces, non-virtual interfaces
+* `static int ath9k_conf_tx` is "configure transmission queue" function
