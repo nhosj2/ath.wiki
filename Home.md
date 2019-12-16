@@ -26,6 +26,7 @@ Need to mark potentially useful terms!
 * TX/RX := Abbreviations for Transmit/Receive
 * ACS := Adaptive Channel Selection
   - AC := Access Control ?
+* **(*)RIFS := Reduced IFS**
 
 ##### Brain-fficial Stuff
 
