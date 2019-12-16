@@ -28,6 +28,8 @@ Need to mark potentially useful terms!
   - AC := Access Control ?
 * **(*)RIFS := Reduced IFS**
 * DMA := Direct Memory Access
+* HAL := Hardware Abstraction Layer
+  - Seems like manufacturers hide their lower level implementations in the form of HAL as binary code.
 
 ##### Brain-fficial Stuff
 
