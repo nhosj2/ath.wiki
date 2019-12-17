@@ -50,5 +50,27 @@ Need to mark potentially useful terms!
 ##### /ath9k/mac.c
 managing transmit & receive actions
 
+##### /ath9k/mac.h
+* OFDM_SIFS_TIME and INIT_AIFS
+  - line 44, 59
+
 ##### /ath9k/hw.c
 writes parameters such as sifs to hardware (register)
+* `void ...init_global_settings (...)`
+  - line 1026
+  - calculate & set sifs time, slottime, ack timeout, cts timeout
+
+
+## Points of NON-Interest
+
+* /ath9k/reg.h
+* ~~_phy.c/h
+* beacon.c
+* ~~_wow.c/h
+
+
+## Need to Investigate
+
+* htc_drv_~~.c/h
+* dynack.c
+* xmit.c
