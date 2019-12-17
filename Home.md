@@ -89,3 +89,6 @@ driver initialization
   - htc driver is related to USB
 
 ## Need to Investigate
+
+Seems like driver is built around generic files such as mac.c, hw.c and then adds device/chipset specific code like arXXXX_~~.c/h.
+Therefore, have to pinpoint which chipset/cpu we're dealing with.
