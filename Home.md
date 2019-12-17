@@ -61,6 +61,22 @@ writes parameters such as sifs to hardware (register)
   - line 1026
   - calculate & set sifs time, slottime, ack timeout, cts timeout
 
+##### /ath9k/init.c
+driver initialization
+* `static int ath9k_init_queues ( ... )`
+  - line 344
+  - calls `ath_txq_setup(...)`
+
+##### /ath9k/xmit.c
+* `struct ath_txq *ath_txq_setup ( ... )`
+  - line 1701~
+  - qi.tqi_aifs = ATH9K_TXQ_USEDEFAULT ?
+
+##### /ath9k/ath9k.h
+* `struct ath_txq`
+  - line 159
+  - transmission queue struct
+
 
 ## Points of NON-Interest
 
@@ -68,10 +84,8 @@ writes parameters such as sifs to hardware (register)
 * ~~_phy.c/h
 * beacon.c
 * ~~_wow.c/h
-
+* dynack.c
+* htc_~~.c/h
+  - htc driver is related to USB
 
 ## Need to Investigate
-
-* htc_drv_~~.c/h
-* dynack.c
-* xmit.c
