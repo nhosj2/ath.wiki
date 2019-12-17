@@ -18,7 +18,8 @@ Need to mark potentially useful terms!
   - `struct ieee80211_*` : structs about ieee80211 specifications.
   - `struct ieee80211_vif` : per-interface data (if == interface)
   - http://www.hep.by/gnu/kernel/80211/API-struct-ieee80211-hw.html
-* **(*)AIFS := Acknowledgement IFS**
+* **(*)AIFS := Acknowledgement IFS or Arbitrary IFS**
+* **(*)EIFS := Extended IFS**
 * **(*)C-MPDU := Coded MAC Protocol Data Unit**
 * **(*)A-MPDU := Aggregate MAC Protocol Data Unit**
 * **(*)S-MPDU := Single MAC Protocol Data Unit**
