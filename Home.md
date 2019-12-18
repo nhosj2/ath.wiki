@@ -2,6 +2,11 @@
 
 **STUDY [THIS!!](https://www.wlanpedia.org/ko/tech/mac/)**
 
+## CHANGES
+
+OpenWrt version is now v18.06.5. Need to re-assess points of interest.
+
+
 ## Terminologies
 
 Need to mark potentially useful terms!
